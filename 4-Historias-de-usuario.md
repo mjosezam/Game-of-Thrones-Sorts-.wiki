@@ -1,8 +1,6 @@
-1. Yo como jugador quiero tener la capacidad de utilizar a un caballero el cual vuela en un grifo durante el juego de tipo side scroll y tener la posibilidad de presionar un botón el cual sirva para atacar a una horda de dragones quienes tienen diferentes características para así realizar un juego más dinámico.
+1. Yo como jugador quiero tener la capacidad de movilizar a un caballero el cual vuela en un grifo durante el juego de tipo side scroll y tener la posibilidad de presionar un botón el cual sirva para atacar a una horda de dragones quienes tienen diferentes características para así realizar un juego más dinámico.
 
-2. Yo como jugador quiero poder movilizar el caballero hacia cualquier dirección para mejorar mi movilidad y la dinámica del juego. 
-
-3. Yo como jugador quiero poder esquivar o atacar a mis enemigos, mientras estos se mueven, e ir sumando puntos por esto para asi poder ver mi puntaje y mantener el juego  competitivo.
+2. Yo como jugador quiero poder esquivar o atacar a mis enemigos, mientras estos se mueven, e ir sumando puntos por esto para así poder ver mi puntaje y mantener el juego  competitivo.
 
 4. Yo como jugador quiero que al inicio de cada partida ingrese una oleada de dragones de 100 donde se vaya incrementando un 20% la oleada siguiente para aumentar la dificultad del juego. 
 
