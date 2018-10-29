@@ -17,43 +17,43 @@ Se crean los disparos de dragones
 Se termina con la modificación de insertion sort y selection, se inicia con el quick sort y la búsqueda de código de los árboles. se realiza el movimiento del grifo y se investiga acerca de movimiento de dragones. Se realiza el proyecto como server. 
 ### Martes 16 de octubre del 2018 (7:00pm-12:00am)
 Se investiga sobre servlet y el funcionamiento. Se inicia con el movimiento del dragón y se inicia modificación del  arbol avl.
-Se validan las colisiones entre proyectiles y dragones
+Se validan las colisiones entre proyectiles y dragones.
 Se implementa un MouseListener para interactuar con los estados.
 ### Jueves 18 de octubre del 2018 (7:30pm-12:00am)
-Se eliminan los dragones y los misiles al salir de la pantalla
-Se continua con la investigación del servlet 
+Se eliminan los dragones y los misiles al salir de la pantalla.
+Se continua con la investigación del servlet. 
 ### Viernes 19 de octubre del 2018 (4:00pm-12:00am)
-Se realiza la función para el movimiento del fondo
+Se realiza la función para el movimiento del fondo.
 Se crea el Hud.
-Se continua con la investigación del servlet
+Se continua con la investigación del servlet.
 ### Sábado 20 de octubre del 2018 (2:30pm-8:00pm)
-Se realiza la función para el movimiento de los dragones
-Se implementa el hud en pantalla
-Se continua con la investigación del servlet
+Se realiza la función para el movimiento de los dragones.
+Se implementa el hud en pantalla.
+Se continua con la investigación del servlet.
 ### Domingo 21 de octubre del 2018 (10:30pm-5:00pm)(9:00pm-12:00am)
-Se realiza investigación del logger
-Se crean funciones que muestren los stats de los dragones en el hud
-Se continua con la investigación del servlet
+Se realiza investigación del logger.
+Se crean funciones que muestren los stats de los dragones en el hud.
+Se continua con la investigación del servlet.
 ### Lunes 22 de octubre del 2018 (10:30pm-3:00pm)(8:00pm-12:00am)
-Continúa la investigación del logger en el juego
-Se continua con la investigación del servlet
+Continúa la investigación del logger en el juego.
+Se continua con la investigación del servlet.
 ### Martes 23 de octubre del 2018 (7:00pm-12:00am)
-Implementación del logger en los eventos principales del juego
-Corrección de problemas
+Implementación del logger en los eventos principales del juego.
+Corrección de problemas.
 ### Miércoles 24 de octubre del 2018 (8:00pm-12:00am)
 Se investiga sobre cómo serializar documentos de xml a objeto java y objeto java a xml. 
 Se modifica la clase que construye los dragones y se le asigna a cada dragón según su tipo sus stats.
-Corrección de problemas
+Corrección de problemas.
 ### Jueves 25 de octubre del 2018 (7:00pm-12:00am)
-Se diseña y crea la caja del control
-Se programa el código en arduino del control
-Corrección de problemas
+Se diseña y crea la caja del control.
+Se programa el código en arduino del control.
+Corrección de problemas.
 ### Viernes 26 de octubre del 2018 (4:30pm-2:00am)
 Se implementa el código en java que lee las señales del control y se adapta para el movimiento del jugador.
-Corrección de problemas
+Corrección de problemas.
 ### Sábado 27 de octubre del 2018 (2:30pm-4:00am)
-Se termina con la interfaz del juego y el servidor del proyecto
-Corrección de problemas
+Se termina con la interfaz del juego y el servidor del proyecto.
+Corrección de problemas.
 ### Domingo 28 de octubre del 2018 (2:30pm-12:00am)
 Se termina de unir el código y se afinan métodos y se realizan pruebas para estar seguros de que funciona correctamente.
-Corrección de problemas
+Corrección de problemas.
